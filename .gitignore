@@ -1,0 +1,11 @@
+node_modules/
+*.log
+.env
+.env.*
+!.env.example
+dist/
+coverage/
+.vscode/
+.DS_Store
+test-results/
+*.zip

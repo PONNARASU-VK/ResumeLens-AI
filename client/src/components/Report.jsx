@@ -97,9 +97,6 @@ export default function Report({ item }) {
             {item.title} · {stamp(item.created_at)}
           </small>
           <h2>Resume readiness score</h2>
-          <strong>
-            {num(r.earned)} / {r.possible} × 100 = {r.score} <small>rounded · v{item.algorithm}</small>
-          </strong>
           <p>Rule-based estimate. This is not an employer’s ATS score or a guarantee of selection.</p>
         </div>
         <button

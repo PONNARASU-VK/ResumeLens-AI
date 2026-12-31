@@ -1,11 +1,58 @@
+# Dependencies
 node_modules/
-*.log
+
+# Environment variables and credentials
 .env
 .env.*
 !.env.example
+!.env.test.example
+
+# Build files
 dist/
+build/
+
+# Logs
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Database backups and connection details
+*.dump
+*.backup
+*.bak
+*.sql.gz
+neon_connection.txt
+
+# Private keys and certificates
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Testing reports and authentication states
 coverage/
-.vscode/
-.DS_Store
+playwright-report/
 test-results/
+playwright/.auth/
+
+# Local hosting configuration
+.vercel/
+.netlify/
+
+# IDE configuration
+.vscode/
+
+# Cache and temporary files
+.cache/
+.vite/
+*.tmp
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Compressed archives
 *.zip
